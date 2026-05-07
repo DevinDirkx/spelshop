@@ -11,7 +11,7 @@
         <div class="categories-list">
             @foreach($categories as $category)
                 <div class="category-item">
-                    <h2>{{ $category->name }}</h2>
+                    <h2><a href="/categories/{{ $category->id }}">{{ $category->name }}</a></h2>
                     <p>{{ $category->description }}</p>
                 </div>
             @endforeach

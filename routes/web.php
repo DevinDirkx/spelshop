@@ -15,3 +15,4 @@ Route::get('/over', function () {
 });
 Route::get('/categories', [CategoryController::class, 'index'])->name('categories.index');
 Route::get('/products', [ProductController::class, 'index']);
+Route::get('/categories/{id}', [CategoryController::class, 'show']);
